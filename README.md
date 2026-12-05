@@ -10,9 +10,9 @@ I'm hoping to spend more of my free time working on personal software projects a
 
 **[The Modding Archive (TMA)](https://www.themoddingarchive.net/)**
 
-**Flappy Bird**
+**Lily In Space**
 
-A browser recreation of the original game using JavaScript, HTML5 Canvas, Node.js, and Express.
+A browser inspired version of the original Flappy Bird game using JavaScript, HTML5 Canvas, Node.js, and Express.
 
 ## Future Projects
 
