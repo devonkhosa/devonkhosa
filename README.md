@@ -1,11 +1,21 @@
-### Hi!
+# Hi, welcome to my GitHub!
 
-Welcome to my GitHub page, where you will find much of what I do related to code, work, or projects. My main interests are web design and development, mobile application development, and retro video games. I'm always eager to learn new things, especially deep computer science concepts that let me combine my skills with real-world needs/problems. I hope to start spending more of my free time working on a few retro video game projects, so stay tuned for that.
+This is where I share some of the projects I work on in my spare time. My main interests are web development, mobile applications, artificial intelligence, computer hardware, automotive technology, and retro video games.
 
-## Projects that I am currently working on:
+I've always enjoyed figuring out how things work, learning new technologies, and finding practical ways to use them. Lately, I've been spending more time working with Linux, experimenting with local AI models, and getting back into game development.
 
-- TMA (The Modding Archive) <https://www.themoddingarchive.net/>
+I'm hoping to spend more of my free time working on personal software projects and retro games.
 
-## Future projects:
+## Current Projects
 
-- TBD (will add later, more incomming)
+**[The Modding Archive (TMA)](https://www.themoddingarchive.net/)**
+
+**Flappy Bird**
+
+A browser recreation of the original game using JavaScript, HTML5 Canvas, Node.js, and Express.
+
+## Future Projects
+
+I'd like to explore Unity and C# development, build a few Android applications, and experiment with AI and automotive software.
+
+I'll be adding more projects here as I work on them. Thanks for stopping by!
